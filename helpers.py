@@ -5,7 +5,7 @@ from scipy.stats import linregress
 
 def rate_per_year(year, value):
     """Return the linear trend of value through time (units per year) and its standard error."""
-    fit = linregress(year, value)
+    fit = linregress(value, year)
     return fit.slope, fit.stderr
 
 
